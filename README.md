@@ -1,71 +1,74 @@
 <div align="center">
 
+<img src="https://img.shields.io/badge/WEB%20DEVELOPMENT-0B5ED7?style=for-the-badge" alt="Web Development" />
+
 # Luis Solis
 
 ### WordPress & Shopify Developer
 
-**Custom Websites · eCommerce Stores · WooCommerce · Elementor**
-
-I build modern, responsive websites and online stores with a focus on clean design, smooth user experiences, and practical business needs.
-
-[![WordPress](https://img.shields.io/badge/WordPress-21759B?style=for-the-badge&logo=wordpress&logoColor=white)](https://wordpress.org/)
-[![Shopify](https://img.shields.io/badge/Shopify-7AB55C?style=for-the-badge&logo=shopify&logoColor=white)](https://www.shopify.com/)
-[![WooCommerce](https://img.shields.io/badge/WooCommerce-96588A?style=for-the-badge&logo=woocommerce&logoColor=white)](https://woocommerce.com/)
-[![Elementor](https://img.shields.io/badge/Elementor-92003B?style=for-the-badge&logo=elementor&logoColor=white)](https://elementor.com/)
-
-</div>
-
----
-
-## 👋 About Me
-
-Hi, I'm **Luis Solis**, a web developer focused on **WordPress**, **Shopify**, and **eCommerce website development**.
-
-I enjoy turning business ideas into websites that are straightforward to use, work across devices, and are easy to maintain. My focus is on building practical solutions tailored to each project's goals.
-
-- 🧩 **WordPress:** Business websites, page building, and customization
-- 🛍️ **Shopify & WooCommerce:** eCommerce stores and storefront improvements
-- 📱 **Responsive Design:** Mobile-friendly layouts and user experiences
-- ⚙️ **Website Optimization:** Usability, site improvements, and ongoing refinements
-
-## 🛠️ Tools & Technologies
+**Helping businesses build clean, responsive websites and user-friendly eCommerce stores.**
 
 <p>
   <img src="https://img.shields.io/badge/WordPress-21759B?style=flat-square&logo=wordpress&logoColor=white" alt="WordPress" />
   <img src="https://img.shields.io/badge/Shopify-7AB55C?style=flat-square&logo=shopify&logoColor=white" alt="Shopify" />
   <img src="https://img.shields.io/badge/WooCommerce-96588A?style=flat-square&logo=woocommerce&logoColor=white" alt="WooCommerce" />
   <img src="https://img.shields.io/badge/Elementor-92003B?style=flat-square&logo=elementor&logoColor=white" alt="Elementor" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css&logoColor=white" alt="CSS" />
-  <img src="https://img.shields.io/badge/Liquid-008060?style=flat-square&logo=shopify&logoColor=white" alt="Shopify Liquid" />
 </p>
 
-## 💼 What I Work On
+</div>
 
-| Area | Focus |
-| --- | --- |
-| WordPress development | Business websites, custom page layouts, and improvements |
-| Shopify development | Storefront design and Shopify theme customization |
-| WooCommerce | Store configuration and eCommerce user journeys |
-| Responsive web design | Layouts that work across desktop, tablet, and mobile |
-| Website optimization | Design consistency, usability, and ongoing enhancements |
+---
 
-## 🚀 Featured Projects
+## About Me
 
-Public code samples, demos, and project write-ups will be added here as they become available.
+Hi, I'm **Luis Solis**. I work on WordPress websites, Shopify storefronts, and eCommerce experiences that are easy to navigate and designed around real business needs.
 
-<!-- Replace the line above with a table of real projects, links, screenshots, and source code once the work is ready and approved for sharing. Do not publish private client code without permission. -->
+My focus is on **clean layouts, responsive design, and practical website improvements** — from a new business website to updates on an existing online store.
 
-## 🤝 Let's Connect
+## What I Build
 
-I'm interested in connecting with business owners, designers, agencies, and other developers.
+| Service | What it includes |
+| :--- | :--- |
+| **WordPress Websites** | Business websites, Elementor page layouts, and customization |
+| **Shopify Stores** | Storefront setup, theme customization, and improvements |
+| **WooCommerce** | Store configuration and shopping experience improvements |
+| **Responsive Design** | Layouts that work across mobile, tablet, and desktop |
+| **Website Optimization** | Usability, layout, and website refinements |
 
-**GitHub:** [github.com/LuisSolisDev](https://github.com/LuisSolisDev)
+## Tools & Technologies
 
-<!-- Add a verified personal portfolio, LinkedIn profile, and/or professional contact address here when ready. -->
+<p>
+  <img src="https://img.shields.io/badge/WordPress-21759B?style=for-the-badge&logo=wordpress&logoColor=white" alt="WordPress" />
+  <img src="https://img.shields.io/badge/Shopify-7AB55C?style=for-the-badge&logo=shopify&logoColor=white" alt="Shopify" />
+  <img src="https://img.shields.io/badge/WooCommerce-96588A?style=for-the-badge&logo=woocommerce&logoColor=white" alt="WooCommerce" />
+  <img src="https://img.shields.io/badge/Elementor-92003B?style=for-the-badge&logo=elementor&logoColor=white" alt="Elementor" />
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css&logoColor=white" alt="CSS" />
+  <img src="https://img.shields.io/badge/Shopify%20Liquid-008060?style=for-the-badge&logo=shopify&logoColor=white" alt="Shopify Liquid" />
+</p>
+
+## My Approach
+
+- **Understand the goal:** Start with the business, its audience, and what the website needs to achieve.
+- **Build for real devices:** Focus on clear navigation and layouts that work on different screen sizes.
+- **Keep things maintainable:** Prioritize practical solutions that are straightforward to update.
+
+## Selected Work
+
+I will feature public projects, approved demos, and technical write-ups here as they become available.
+
+<!-- Add verified project links and code repositories here only when you have permission to publish them. -->
+
+## Let's Connect
+
+I enjoy connecting with business owners, designers, agencies, and fellow developers.
+
+[![GitHub Profile](https://img.shields.io/badge/GitHub-LuisSolisDev-0B5ED7?style=for-the-badge&logo=github&logoColor=white)](https://github.com/LuisSolisDev)
+
+<!-- Add confirmed personal website, LinkedIn, and X profile URLs here later. -->
 
 ---
 
 <div align="center">
-  <sub>Thoughtful design · Clean development · Better web experiences</sub>
+  <sub>Clean design · Thoughtful development · Better web experiences</sub>
 </div>
