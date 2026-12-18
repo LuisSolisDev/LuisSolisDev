@@ -8,9 +8,9 @@
 <div align="center">
 
   <img
-    src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:081B38,50:0B5ED7,100:38BDF8&amp;height=220&amp;section=header&amp;text=Luis%20Solis&amp;fontSize=54&amp;fontColor=FFFFFF&amp;fontAlignY=38&amp;desc=WordPress%20%26%20Shopify%20Developer&amp;descSize=19&amp;descAlignY=61&amp;animation=fadeIn"
+    src="luis-solis-github-header.gif"
     width="100%"
-    alt="Luis Solis — WordPress and Shopify Developer"
+    alt="Animated blue developer banner for Luis Solis — WordPress and Shopify Developer"
   />
 
   <br />
